@@ -1,0 +1,18 @@
+{
+    "algorithm": "Random Forest",
+    "accuracy": 0.9692,
+    "precision": 0.9687,
+    "recall": 0.9765,
+    "f1_score": 0.9726,
+    "roc_auc": 0.9683,
+    "confusion_matrix": [
+        [
+            937,
+            39
+        ],
+        [
+            29,
+            1206
+        ]
+    ]
+}

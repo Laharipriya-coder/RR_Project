@@ -1,0 +1,178 @@
+html,body {
+    margin: 0;
+    padding: 0;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #0f2027,
+            #000
+        );
+
+    color: #e5e7eb;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    min-height: 100vh;
+}
+
+.dashboard {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #00e5ff;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+.bestModelCard {
+    background: #07131f;
+    border: 2px solid #00ff99;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow:
+        0 0 18px
+        rgba(0,255,153,0.3);
+}
+
+.bestModelCard h2 {
+    margin: 0;
+    color: #9be7ff;
+}
+
+#bestModelName {
+    margin-top: 12px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #00ff99;
+}
+
+.tableSection {
+    margin-bottom: 35px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #07131f;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+th {
+    background: #0c2233;
+    color: #00e5ff;
+    padding: 14px;
+    font-size: 15px;
+}
+
+td {
+    text-align: center;
+    padding: 14px;
+    border-top:
+        1px solid #12343b;
+    font-size: 14px;
+}
+
+tr:hover {
+    background: rgba(
+        0,
+        229,
+        255,
+        0.05
+    );
+}
+
+.chartCard {
+    background: #07131f;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 35px;
+    border: 1px solid #12343b;
+}
+
+.chartCard h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.confusionSection {
+    background: #07131f;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+}
+
+.confusionSection h2 {
+    color: #00e5ff;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#confusionContainer {
+    display: grid;
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(220px,1fr)
+        );
+    gap: 20px;
+}
+
+.confusionCard {
+    background: #081018;
+    border: 1px solid #12343b;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+}
+
+.confusionCard h3 {
+    color: #00ff99;
+    margin-bottom: 16px;
+}
+
+.matrix {
+    display: grid;
+    grid-template-columns:
+        repeat(2,1fr);
+    gap: 10px;
+}
+
+.matrix div {
+    background: #0f172a;
+    padding: 16px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #e5e7eb;
+}
+
+.conclusionCard {
+    background: #07131f;
+    border-radius: 16px;
+    padding: 25px;
+    border-left:
+        5px solid #00e5ff;
+}
+
+.conclusionCard h2 {
+    color: #00e5ff;
+    margin-bottom: 16px;
+}
+
+#finalConclusion {
+    line-height: 1.8;
+    color: #d1d5db;
+    font-size: 15px;
+}

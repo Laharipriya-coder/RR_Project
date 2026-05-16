@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phishing Awareness</title>
+  <link rel="stylesheet" href="training.css">
+  <script src="chart.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+        <h1>
+            PHISHING DETECTION MODELS TRAINING ANALYTICS
+        </h1>
+        <div class="bestModelCard">
+            <h2>BEST MODEL</h2>
+            <div id="bestModelName">
+                Loading...
+            </div>
+
+        </div>
+        <div class="tableSection">
+            <table id="metricsTable">
+                <thead>
+                    <tr>
+                        <th>Algorithm</th>
+                        <th>Accuracy</th>
+                        <th>Precision</th>
+                        <th>Recall</th>
+                        <th>F1</th>
+                        <th>ROC-AUC</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <div class="chartCard">
+            <h2>Accuracy Comparison</h2>
+            <canvas id="accuracyChart"></canvas>
+        </div>
+        <div class="chartCard">
+            <h2>
+                Precision / Recall / F1
+            </h2>
+            <canvas id="prfChart"></canvas>
+        </div>
+        <div class="chartCard">
+            <h2>ROC-AUC Comparison</h2>
+            <canvas id="rocChart"></canvas>
+        </div>
+        <div class="confusionSection">
+            <h2>Confusion Matrices</h2>
+            <div id="confusionContainer">
+            </div>
+        </div>
+        <div class="conclusionCard">
+            <h2>Final Conclusion</h2>
+            <p id="finalConclusion">
+            </p>
+        </div>
+    </div>
+    <script src="training.js"></script>
+</body>
+</html>
